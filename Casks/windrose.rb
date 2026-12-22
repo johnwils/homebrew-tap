@@ -1,6 +1,6 @@
 cask "windrose" do
-  version "0.7.7"
-  sha256 "188e7562f5517783334eb5d9f5f2fc702341382cf4231b3bc0ef9dc431a64023"
+  version "0.7.8"
+  sha256 "6d27def7deace279edd4c376b4f8ff4424a145f49c77a848209b6a35046fc4fb"
 
   url "https://updates.index9.dev/windrose/releases/Windrose-#{version}.dmg",
       verified: "updates.index9.dev/windrose/"
