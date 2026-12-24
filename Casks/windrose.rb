@@ -17,7 +17,7 @@ cask "windrose" do
   depends_on arch: :arm64
   # Real floor is macOS 13.3 (LSMinimumSystemVersion). Homebrew can only say
   # Ventura (13.0); macOS itself refuses to launch the app below 13.3.
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Windrose.app"
 
