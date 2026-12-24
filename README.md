@@ -36,8 +36,7 @@ Model presets: https://index9.dev/whetstone/model-presets
 ## Tap usage
 
 ```sh
-brew tap johnwils/tap
-brew install --cask windrose
+brew install --cask johnwils/tap/windrose
 brew upgrade --cask windrose
 brew uninstall --cask windrose
 ```
